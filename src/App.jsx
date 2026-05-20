@@ -12,6 +12,7 @@ export default function App() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(null)
   const [sessionId, setSessionId] = useState(null)
+  const [latestAssistantIdx, setLatestAssistantIdx] = useState(null)
   const bottomRef = useRef(null)
 
   useEffect(() => {
@@ -20,6 +21,7 @@ export default function App() {
 
   const sendMessage = async (question) => {
     setError(null)
+    setLatestAssistantIdx(null)
     const userMessage = { role: 'user', content: question }
     setMessages((prev) => [...prev, userMessage])
     setLoading(true)
@@ -40,8 +42,16 @@ export default function App() {
 
       const data = await res.json()
       if (data.session_id) setSessionId(data.session_id)
-      const assistantMessage = { role: 'assistant', content: data.answer }
-      setMessages((prev) => [...prev, assistantMessage])
+      const assistantMessage = {
+        role: 'assistant',
+        content: data.answer,
+        follow_ups: data.follow_ups || [],
+      }
+      setMessages((prev) => {
+        const updated = [...prev, assistantMessage]
+        setLatestAssistantIdx(updated.length - 1)
+        return updated
+      })
     } catch (err) {
       setError('Unable to reach the server. Please ensure the backend is running.')
     } finally {
@@ -79,7 +89,12 @@ export default function App() {
           )}
 
           {messages.map((msg, i) => (
-            <ChatMessage key={i} message={msg} />
+            <ChatMessage
+              key={i}
+              message={msg}
+              showFollowUps={i === latestAssistantIdx}
+              onFollowUpSelect={sendMessage}
+            />
           ))}
 
           {loading && <TypingIndicator />}
