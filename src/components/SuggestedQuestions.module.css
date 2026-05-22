@@ -11,7 +11,7 @@
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.1em;
-  color: #555;
+  color: #64748b;
   text-transform: uppercase;
 }
 
@@ -24,10 +24,10 @@
 }
 
 .pill {
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #ffffff;
+  border: 1.5px solid #0047AB;
   border-radius: 100px;
-  color: #aaa;
+  color: #0047AB;
   cursor: pointer;
   font-family: inherit;
   font-size: 13px;
@@ -38,9 +38,9 @@
 }
 
 .pill:hover {
-  border-color: rgba(232, 0, 29, 0.5);
-  color: #f0f0f0;
-  background: rgba(232, 0, 29, 0.06);
+  background: #0047AB;
+  border-color: #0047AB;
+  color: #ffffff;
 }
 
 @keyframes fadeIn {

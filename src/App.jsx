@@ -67,8 +67,8 @@ export default function App() {
         <div className={styles.headerInner}>
           <div className={styles.logoMark} />
           <div className={styles.headerText}>
-            <h1 className={styles.title}>Techno-AI</h1>
-            <p className={styles.subtitle}>Answers based on Technossus website knowledge.</p>
+            <h1 className={styles.title}>W&B Assistant</h1>
+            <p className={styles.subtitle}>Your Word & Brown insurance knowledge assistant.</p>
           </div>
         </div>
       </header>

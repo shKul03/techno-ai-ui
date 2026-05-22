@@ -16,7 +16,7 @@ export default function ChatMessage({
   return (
     <div className={`${styles.wrapper} ${isUser ? styles.userWrapper : styles.assistantWrapper}`}>
       {!isUser && (
-        <div className={styles.label}>TECHNOSSUS AI</div>
+        <div className={styles.label}>W&B ASSISTANT</div>
       )}
       <div className={`${styles.bubble} ${isUser ? styles.userBubble : styles.assistantBubble}`}>
         {isUser ? (

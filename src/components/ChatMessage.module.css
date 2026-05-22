@@ -19,7 +19,7 @@
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #e8001d;
+  color: #0047AB;
   margin-bottom: 8px;
   padding-left: 2px;
 }
@@ -31,23 +31,25 @@
 }
 
 .userBubble {
-  background: #1e1e1e;
-  color: #f0f0f0;
+  background: #0047AB;
+  color: #ffffff;
   border-bottom-right-radius: 4px;
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  border: none;
 }
 
 .assistantBubble {
-  background: #111111;
-  color: #e8e8e8;
+  background: #ffffff;
+  color: #1a1a2e;
   border-bottom-left-radius: 4px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
 
 .line {
   margin: 0;
   font-size: 14.5px;
   font-weight: 400;
+  color: inherit;
 }
 
 .line + .line {
@@ -74,21 +76,23 @@
 }
 
 .followUpPill {
-  background: transparent;
-  border: 1px solid var(--border, #e0e0e0);
+  background: #0047AB;
+  border: none;
   border-radius: 999px;
-  padding: 6px 14px;
+  padding: 8px 18px;
   font-size: 13px;
-  color: var(--text-secondary, #555);
+  font-weight: 600;
+  color: #ffffff;
   cursor: pointer;
   transition: all 140ms ease;
   white-space: nowrap;
 }
 
 .followUpPill:hover {
-  background: var(--surface-hover, #f5f5f5);
-  border-color: var(--border-hover, #bbb);
-  color: var(--text-primary, #111);
+  background: #003380;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 71, 171, 0.3);
 }
 
 .markdown {

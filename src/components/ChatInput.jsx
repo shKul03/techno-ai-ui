@@ -32,7 +32,7 @@ export default function ChatInput({ onSend, disabled }) {
         <textarea
           ref={textareaRef}
           className={styles.textarea}
-          placeholder="Ask anything about Technossus…"
+          placeholder="Ask anything about Word & Brown..."
           value={value}
           onChange={(e) => setValue(e.target.value)}
           onKeyDown={handleKeyDown}

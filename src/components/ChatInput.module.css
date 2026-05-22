@@ -5,6 +5,7 @@
   align-items: center;
   gap: 10px;
   padding: 0 24px 24px;
+  background: #ffffff;
 }
 
 .inputWrapper {
@@ -13,15 +14,15 @@
   display: flex;
   align-items: flex-end;
   gap: 12px;
-  background: #111111;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 28px;
+  background: #f5f7fa;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
   padding: 12px 12px 12px 22px;
   transition: border-color 0.2s ease;
 }
 
 .inputWrapper:focus-within {
-  border-color: rgba(255, 255, 255, 0.2);
+  border-color: #0047AB;
 }
 
 .textarea {
@@ -29,7 +30,7 @@
   background: transparent;
   border: none;
   outline: none;
-  color: #f0f0f0;
+  color: #1a1a2e;
   font-family: inherit;
   font-size: 14.5px;
   font-weight: 400;
@@ -38,11 +39,11 @@
   min-height: 24px;
   max-height: 160px;
   overflow-y: auto;
-  caret-color: #e8001d;
+  caret-color: #0047AB;
 }
 
 .textarea::placeholder {
-  color: #444;
+  color: #94a3b8;
 }
 
 .textarea::-webkit-scrollbar {
@@ -55,8 +56,8 @@
   height: 40px;
   border-radius: 50%;
   border: none;
-  background: #1e1e1e;
-  color: #444;
+  background: #e2e8f0;
+  color: #94a3b8;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -69,18 +70,18 @@
 }
 
 .sendBtnActive {
-  background: #e8001d;
-  color: #fff;
+  background: #0047AB;
+  color: #ffffff;
 }
 
 .sendBtnActive:hover {
-  background: #c8001a;
+  background: #003380;
   transform: scale(1.05);
 }
 
 .disclaimer {
   font-size: 11px;
-  color: #3a3a3a;
+  color: #94a3b8;
   font-weight: 400;
   letter-spacing: 0.01em;
 }

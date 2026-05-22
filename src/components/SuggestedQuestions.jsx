@@ -1,10 +1,10 @@
 import styles from './SuggestedQuestions.module.css'
 
 const QUESTIONS = [
-  'What services does Technossus offer?',
-  'Tell me about Technossus case studies.',
-  'What industries does Technossus serve?',
-  'How can I contact Technossus?',
+  'What services does Word & Brown offer?',
+  'How do I get a quote?',
+  'Tell me about small group insurance.',
+  'How can I contact Word & Brown?',
 ]
 
 export default function SuggestedQuestions({ onSelect }) {

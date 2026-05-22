@@ -10,14 +10,14 @@
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #e8001d;
+  color: #0047AB;
   margin-bottom: 8px;
   padding-left: 2px;
 }
 
 .bubble {
-  background: #111111;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
   border-radius: 18px;
   border-bottom-left-radius: 4px;
   padding: 14px 20px;
@@ -31,7 +31,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #555;
+  background: #0047AB;
   animation: pulse 1.4s ease-in-out infinite;
 }
 
@@ -41,11 +41,11 @@
 
 @keyframes pulse {
   0%, 60%, 100% {
-    background: #444;
+    background: #93b4e0;
     transform: scale(1);
   }
   30% {
-    background: #888;
+    background: #0047AB;
     transform: scale(1.2);
   }
 }
