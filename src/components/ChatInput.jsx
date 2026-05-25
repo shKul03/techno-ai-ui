@@ -51,7 +51,7 @@ export default function ChatInput({ onSend, disabled }) {
         </button>
       </div>
       <p className={styles.disclaimer}>
-        Answers are based on Technossus website content.
+        Answers are based on Word & Brown website content.
       </p>
     </div>
   )
